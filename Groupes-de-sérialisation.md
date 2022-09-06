@@ -4,7 +4,7 @@ Les groupes de sérialisation permet globalement de restreindre les champs séri
 
 Il est compliqué de trouver une norme pour homogénéiser les groupes de sérialisation mais pour le moment, voici le format des groupes qui est choisi : 
 - `_entity_:basic` : Regoupe les informations **essentielles** mais **non-sensibles**.
-- `_entity_:extend` : Regroupe les informations **essentiels** **ET** **non-essentielles** et toujours **non-sensibles**.
+- `_entity_:extend` : Regroupe les informations **essentiels** **ET** **non-essentielles** et toujours **non-sensibles**. Ce groupe regroupe également les attributs de `_entity_:basic`.
 - `_entity_:partial` : Regroupe des informations **non-essentiels** **ET** **non-sensibles** utilisées.
 - `_entity_:partial:_context_` : Regroupe des informations **non-essentiels** **ET** **non-sensibles** utilisées dans un contexte particulier.
 
