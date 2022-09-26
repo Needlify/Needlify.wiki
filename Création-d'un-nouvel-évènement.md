@@ -14,3 +14,5 @@ Pour créer un nouveau type d'évènement, il faut :
 - Créer le nouveau message
 - Déterminer le déclencheur
 - Sauvegarder l'évènement dans la base de données
+
+Le message renseigné peut contenir du markdown
