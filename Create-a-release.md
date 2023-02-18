@@ -10,6 +10,6 @@ This label will be use to automatically increment the release number.
 
 2. **Squash and merge** all branches to `dev`
 
-3. Once everything is squashed and merged into `dev`, a new PR can be created to merge `dev` into `master`.
+3. Once everything is squashed and merged into `dev`, a new PR can be created to **Merge the pull request** from `dev` into `master`.
 
 4. Once this last PR is merged, a release will be automatically created and will contains the changelog in the release body (This changelog is created based on the PR labels)
