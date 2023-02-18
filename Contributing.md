@@ -31,3 +31,10 @@ If you want to contribute to this project, you should know that there are a few 
 > When you want to update the php or node dependencies
 
 `deps/issue-name`, `dep/issue-name`, `dependencies/issue-name` or `dependency/issue-name`
+
+## Process
+
+1. Create a branch from `dev`
+2. Call it according to what you want to do (see [Branches](#branches))
+3. Once done, create a pull request to **Squash and Merge** your code into `dev`
+4. Once a new release is drafted, the branch `dev` will be **Merges** into `master`
